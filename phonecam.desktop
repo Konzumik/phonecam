@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PhoneCam
+Comment=Phone camera as a webcam (scrcpy → v4l2loopback)
+Comment[ru]=Камера телефона как вебка (scrcpy → v4l2loopback)
+Exec=phonecam
+Icon=camera-web
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=webcam;camera;scrcpy;android;вебка;камера;
+StartupWMClass=xyz.konzumik.PhoneCam
