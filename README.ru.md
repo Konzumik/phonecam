@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.png">
+    <img src="docs/hero-light.png" alt="PhoneCam — the control panel for using an Android phone camera as a Linux webcam" width="100%">
+  </picture>
+</p>
+
 [English](README.md) · **Русский**
 
 Сделано с [Claude Code](https://claude.com/claude-code): ИИ-агент Anthropic для программирования — мой напарник в этом проекте.
